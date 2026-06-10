@@ -1,0 +1,6 @@
+{
+  "name": "Aesthetic Match AI",
+  "description": "Analyze reference images with Gemini AI to extract style DNA and apply tone-matching edits to raw images with responsive real-time intensity controls and split comparison views.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
